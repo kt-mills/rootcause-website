@@ -2,34 +2,9 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { QUESTIONS } from "@/data/questions";
 
-// ---------------------------------------------------------------------------
-// Kamille: edit the QUESTIONS array below to add, remove, or reword questions.
-// Each question needs:
-//   - id:      a short unique string (used as the key in the submitted data)
-//   - label:   the question shown to the person
-//   - type:    "text" | "textarea" | "select" | "radio"
-//   - options: array of strings (only needed for "select" and "radio")
-// ---------------------------------------------------------------------------
-const QUESTIONS = [
-  {
-    id: "hair_type",
-    label: "How would you describe your hair type?",
-    type: "select",
-    options: ["Straight", "Wavy", "Curly", "Coily"],
-  },
-  {
-    id: "wash_frequency",
-    label: "How often do you wash your hair?",
-    type: "radio",
-    options: ["Daily", "Every 2-3 days", "Weekly", "Less than weekly"],
-  },
-  {
-    id: "main_concern",
-    label: "What's your biggest hair concern right now?",
-    type: "textarea",
-  },
-];
+// Questions are defined in data/questions.js — edit them there.
 
 export default function Survey() {
   const router = useRouter();
@@ -55,6 +30,11 @@ export default function Survey() {
             <label style={{ display: "block", fontWeight: 600, marginBottom: "0.5rem" }}>
               {q.label}
             </label>
+            {q.hint && (
+              <p style={{ fontSize: "0.875rem", color: "#666", marginTop: "-0.25rem", marginBottom: "0.5rem" }}>
+                {q.hint}
+              </p>
+            )}
             {q.type === "text" && (
               <input
                 type="text"
@@ -98,6 +78,32 @@ export default function Survey() {
                     {opt}
                   </label>
                 ))}
+              </div>
+            )}
+            {q.type === "multiselect" && (
+              <div>
+                {q.options.map((opt) => {
+                  const selected = answers[q.id] || [];
+                  return (
+                    <label key={opt} style={{ display: "block", fontWeight: 400, marginBottom: "0.25rem" }}>
+                      <input
+                        type="checkbox"
+                        value={opt}
+                        checked={selected.includes(opt)}
+                        onChange={(e) =>
+                          updateAnswer(
+                            q.id,
+                            e.target.checked
+                              ? [...selected, opt]
+                              : selected.filter((o) => o !== opt)
+                          )
+                        }
+                        style={{ marginRight: "0.5rem" }}
+                      />
+                      {opt}
+                    </label>
+                  );
+                })}
               </div>
             )}
           </div>
