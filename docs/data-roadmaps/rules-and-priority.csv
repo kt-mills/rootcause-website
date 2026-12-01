@@ -1,0 +1,29 @@
+Rule,If (answers),Then (step),Product,How often,Need to know,Priority,Status
+1,Always,Cleanse,Double cleanse with the routine's shampoo,Every wash,,0,Confirmed
+2,"Color = Vivids, Box color, Permanent/Demi, or Other",Cleanse + Condition,Amika The Protector Shampoo + Conditioner,Every wash,,5,Confirmed
+3,Color = Bleached/Lightened (all-over),Cleanse + Condition,Amika The Kure Shampoo + Conditioner,Every wash,,5,Confirmed
+4,Goal = Damage repair,Cleanse + Condition + Treat,Amika The Kure Shampoo + Conditioner + Intense Strength Repair Mask,Every wash,,4,Needs review
+5,Hair pattern = Coily,Cleanse + Condition,Amika Hydro Rush Shampoo + Conditioner,Every wash,,1,Confirmed
+6,"Chlorine/saltwater = Regularly or Occasionally AND Color = ""No"" (not color-treated)",good-to-know,Olaplex Nº.4C Bond Maintenance Clarifying Shampoo,TBD,,3,Confirmed
+7,Porosity = Low OR Concerns include Product build up,good-to-know,Olaplex Nº.4C Bond Maintenance Clarifying Shampoo,As needed,,3,Confirmed
+8,Goal = Moisture AND hair pattern = Curly or Coily AND density is not Fine,Treat,Amika Hydro Rush Mask,2x/ week,,4,Needs review
+9,Goal = Moisture AND density = Fine,Treat,Amika Dream Routine Overnight Hydrating Hair Mask,1x/ week,,4,Needs review
+10,"Color = any ""Yes"" answer AND routine includes Amika Reset (scalp issues)",good-to-know,Amika Reset Pink Charcoal Scalp Cleansing Oil,As needed,"Reset is not color-safe. Use it with discretion, only when your scalp needs it.",3,Confirmed
+11,"Chlorine/saltwater = Regularly or Occasionally AND Color = any ""Yes"" answer",good-to-know,The routine's conditioner or leave-in,Every swim,"Before swimming: wet your hair with clean water, apply conditioner or leave-in, and wear a swim cap. Rinse right after. No chelating shampoo, because it strips color.",5,Confirmed
+12,"Chlorine/saltwater = Regularly or Occasionally AND Color = any ""Yes"" answer",good-to-know,Amika Soulfood Mask,After swimming (TBD),"Chlorine dries hair out and fades color, so follow after swimming with Soulfood Mask. It's for all hair types 1-4c.",5,Needs review
+13,"Color = any ""Yes"" answer AND (Porosity = Low OR Concerns include Product build up)",good-to-know,Olaplex Nº.4C Bond Maintenance Clarifying Shampoo,As needed,"Olaplex Nº.4C is a deep clarifying shampoo and isn't color-safe. Use it only when your hair feels coated or weighed down by products, not every wash.",5,Confirmed
+14,Goal = Moisture/hydration AND hair pattern is not Curly or Coily AND density is not Fine,Treat,Amika Soulfood Mask,TBD,Soulfood is for all hair types 1-4c.,4,Draft
+15,"Color = any ""Yes"" answer except Bleached/Lightened (all-over)",Treat,Amika The Protector Color Protect + Strengthen Treatment,TBD,Exception profile: adds a 5th step.,5,Draft
+16,Color = Bleached/Lightened (all-over),Treat,Amika The Kure Intense Strength Repair Mask,TBD,Exception profile: adds a 5th step.,5,Draft
+17,Concerns include Breakage,Treat,Amika The Kure Intense Strength Repair Mask,TBD,Exception profile: adds a 5th step.,3,Draft
+18,Concerns include Dryness AND hair pattern = Curly or Coily,Treat,Amika Hydro Rush Mask,TBD,Exception profile: adds a 5th step.,3,Draft
+19,Concerns include Dryness AND hair pattern is not Curly or Coily,Treat,Amika Dream Routine Overnight Hydrating Hair Mask,TBD,Exception profile: adds a 5th step.,3,Draft
+,,,,,,,
+PRIORITY: how the routine is picked,,,,,,,
+"Every profile gets 4 core products, one per step: Cleanse, Condition, Leave-in, Style. Some profiles meeting an exception also get a 5th: Treat (see routine-steps). The routine never goes above 5.",,,,,,,
+Start from the hair pattern default (question-map rows 2–5).,,,,,,,
+"When more than one answer names a product for the same step, the higher level wins: 1) Color or bleach, 2) Goal, 3) Concern, 4) Detangling habit, 5) Hair pattern default.",,,,,,,
+"If two answers are at the same level, the more specific answer wins. The losing product moves to good-to-know when it still applies.",,,,,,,
+Rule priority numbers on this sheet follow the same order: a higher number wins.,,,,,,,
+"Priority numbers: 5 = color or bleach, 4 = goal, 3 = concern, 2 = detangling habit, 1 = hair pattern default, 0 = always.",,,,,,,
+"Treat is only added when a Treat rule applies. If more than one applies, the highest priority one picks the product and the others are dropped.",,,,,,,
