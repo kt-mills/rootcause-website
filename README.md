@@ -18,6 +18,40 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 
+## Repo structure
+
+```
+rootcause-website/
+├── README.md
+├── app/               # Next.js App Router pages & layouts
+├── data/              # survey questions (edit `questions.js` here)
+├── docs/              # frontend-specific notes & decisions
+└── public/            # static assets (images, favicon, etc.)
+```
+
+Directories get created as we need them.
+
+## Development workflow
+
+### Branch naming
+
+Create a branch off `main` with a prefix that matches what you're doing:
+
+- **`feat/`** — new feature or capability (`feat/survey-form`)
+- **`fix/`** — bug fix (`fix/submit-button-error`)
+- **`chore/`** — everything else: tooling, docs, dependency bumps, infra tweaks (`chore/update-readme`)
+
+### Opening a PR
+
+- Target `main`
+- One logical change per PR
+- Request review from the other person
+- Squash and merge once approved
+
+## Status
+
+Currently in **Sprint 1**. See the project board on GitHub for live status.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
