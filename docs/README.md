@@ -100,7 +100,7 @@ When the questionnaire below changes, update that file to match.
 - Hair band/ties/elastics
 - Hair left loose (no covering/ties)
 
-**How often do you wear tight hairstyles (buns, ponytails, slick back style, on-scalp braids)?**
+**How often do you wear tight hairstyles (buns, ponytails, braids, twists, locs)?**
 - Daily
 - Frequently
 - Occasionally
