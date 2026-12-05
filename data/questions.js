@@ -148,7 +148,7 @@ export const QUESTIONS = [
   {
     id: "tight_hairstyles",
     section: "Mechanical Damage Factors",
-    label: "How often do you wear tight hairstyles (buns, ponytails, slick back style, on-scalp braids)?",
+    label: "How often do you wear tight hairstyles (buns, ponytails, braids, twists, locs)?",
     type: "radio",
     options: ["Daily", "Frequently", "Occasionally", "Rarely"],
   },
