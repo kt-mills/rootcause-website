@@ -1,6 +1,7 @@
 // ---------------------------------------------------------------------------
 // RootCause survey questions.
-// Source: the questionnaire in docs/README.md — keep the two in sync.
+// This file is the single source of truth for the survey questions (website
+// and database). docs/README.md has a readable copy — keep it in sync.
 //
 // Add, remove, or reword questions here — the survey page reads this list.
 // Each question needs:
@@ -28,7 +29,7 @@ export const QUESTIONS = [
   {
     id: "hair_density",
     section: "Hair Density & Porosity",
-    label: "How would you describe the thickness of your hair? (density)",
+    label: "How would you describe the thickness (density) of your hair?",
     type: "radio",
     options: ["Fine", "Medium", "Thick"],
   },
@@ -40,7 +41,7 @@ export const QUESTIONS = [
     options: [
       "Absorbs water quickly, dries fast (high porosity)",
       "Takes a while to get wet, dries slowly (low porosity)",
-      "Not sure or a mix of both listed above (medium/balanced porosity)",
+      "Not sure, or a mix of both (medium/balanced porosity)",
     ],
   },
 
@@ -51,13 +52,13 @@ export const QUESTIONS = [
     label: "Do you currently color-treat your hair?",
     type: "radio",
     options: [
-      "No — Not color-treated ever, or in the past 2/3 years",
-      "Yes — Balayage/Highlights",
-      "Yes — Vivids (fantasy colors)",
-      "Yes — Box color (at-home, single process)",
-      "Yes — Bleached/Lightened (all-over)",
-      "Yes — Permanent/Demi-permanent color (no bleaching/lightening)",
-      "Yes — Other (henna, keratin color, etc.)",
+      "No — not color-treated ever or in the last 2 years",
+      "Yes — balayage/highlights",
+      "Yes — vivids (fantasy colors)",
+      "Yes — box color (at-home, single process)",
+      "Yes — bleached/lightened (all-over)",
+      "Yes — permanent/demi-permanent color (no bleaching/lightening)",
+      "Yes — other (henna, keratin color, etc.)",
     ],
   },
   {
@@ -69,8 +70,8 @@ export const QUESTIONS = [
       "Every 4–6 weeks",
       "Every 6–8 weeks",
       "Every 8–12 weeks",
-      "As needed / no set schedule",
-      "N/A — not color-treated",
+      "As needed (no set schedule)",
+      "N/A (not color-treated)",
     ],
   },
 
@@ -88,8 +89,8 @@ export const QUESTIONS = [
       "Lack of shine/luster",
       "Frizz",
       "Scalp issues (itchy, flaky, oily)",
+      "Product buildup",
       "None of the above",
-      "Product build up",
     ],
   },
 
@@ -106,14 +107,14 @@ export const QUESTIONS = [
     section: "Heat & Styling Habits",
     label: "Do you typically use a heat protectant when styling with heat?",
     type: "radio",
-    options: ["Always", "Sometimes", "Never", "N/A (don't use heat)"],
+    options: ["Always", "Sometimes", "Never", "N/A (I don't use heat)"],
   },
 
   // --- Lifestyle & Environmental Exposure ---------------------------------
   {
     id: "activity_level",
     section: "Lifestyle & Environmental Exposure",
-    label: "How frequent are you active? (gym, classes, sports)",
+    label: "How often do you sweat from exercise or activity?",
     type: "radio",
     options: ["Daily", "Several times a week", "Occasionally", "Rarely"],
   },
@@ -127,22 +128,23 @@ export const QUESTIONS = [
   {
     id: "chlorine_saltwater",
     section: "Lifestyle & Environmental Exposure",
-    label: "Are you frequently exposed to chlorine or saltwater (pool, ocean)?",
+    label: "How often is your hair exposed to chlorine or saltwater (pool, ocean)?",
     type: "radio",
-    options: ["Yes, regularly", "Occasionally", "Rarely/never"],
+    options: ["Regularly", "Occasionally", "Rarely or never"],
   },
 
   // --- Mechanical Damage Factors ------------------------------------------
   {
     id: "bedtime_hair",
     section: "Mechanical Damage Factors",
-    label: "Before bed, how do you wear your hair?",
+    label: "How do you protect your hair at night?",
     hint: "Select all that apply",
     type: "multiselect",
     options: [
-      "Satin/silk pillowcase, bonnet, scrunchie",
-      "Hair band/ties/elastics",
-      "Hair left loose (no covering/ties)",
+      "Satin/silk pillowcase or bonnet",
+      "Cotton pillowcase (no protection)",
+      "Hair tied up tightly",
+      "Hair left loose",
     ],
   },
   {
@@ -157,7 +159,12 @@ export const QUESTIONS = [
     section: "Mechanical Damage Factors",
     label: "How do you typically detangle your hair?",
     type: "radio",
-    options: ["Brush/comb, when dry", "Brush/comb, when wet"],
+    options: [
+      "Wide-tooth comb or fingers, on wet hair with conditioner",
+      "Brush, on dry hair",
+      "Brush, on damp hair",
+      "I rarely detangle carefully",
+    ],
   },
 
   // --- Goals --------------------------------------------------------------
@@ -165,15 +172,13 @@ export const QUESTIONS = [
     id: "hair_goals",
     section: "Goals",
     label: "What's your main hair goal right now?",
-    hint: "Select all that apply",
-    type: "multiselect",
+    type: "radio",
     options: [
       "Length retention/growth",
       "Moisture/hydration",
       "Damage repair",
       "Definition (for curly/coily types)",
       "Volume",
-      "Overall maintenance",
     ],
   },
 ];

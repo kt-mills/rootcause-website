@@ -2,8 +2,7 @@
 
 Reference material for the RootCause team (not used by the app at runtime).
 
-The questions the website actually shows live in [`data/questions.js`](../data/questions.js).
-When the questionnaire below changes, update that file to match.
+The survey questions are defined in [`data/questions.js`](../data/questions.js), the single source of truth for the website and the database. The questionnaire below is a readable copy. When `questions.js` changes, update this copy to match.
 
 ---
 
@@ -21,7 +20,7 @@ When the questionnaire below changes, update that file to match.
 
 ## Hair Density & Porosity
 
-**How would you describe the thickness of your hair? (density)**
+**How would you describe the thickness (density) of your hair?**
 - Fine
 - Medium
 - Thick
@@ -29,25 +28,25 @@ When the questionnaire below changes, update that file to match.
 **When your hair gets wet, how does it behave?**
 - Absorbs water quickly, dries fast (high porosity)
 - Takes a while to get wet, dries slowly (low porosity)
-- Not sure or a mix of both listed above (medium/balanced porosity)
+- Not sure, or a mix of both (medium/balanced porosity)
 
 ## Color Treatment
 
 **Do you currently color-treat your hair?**
-- No — Not color-treated ever, or in the past 2/3 years
-- Yes — Balayage/Highlights
-- Yes — Vivids (fantasy colors)
-- Yes — Box color (at-home, single process)
-- Yes — Bleached/Lightened (all-over)
-- Yes — Permanent/Demi-permanent color (no bleaching/lightening)
-- Yes — Other (henna, keratin color, etc.)
+- No — not color-treated ever or in the last 2 years
+- Yes — balayage/highlights
+- Yes — vivids (fantasy colors)
+- Yes — box color (at-home, single process)
+- Yes — bleached/lightened (all-over)
+- Yes — permanent/demi-permanent color (no bleaching/lightening)
+- Yes — other (henna, keratin color, etc.)
 
 **How often do you touch up your color?**
 - Every 4–6 weeks
 - Every 6–8 weeks
 - Every 8–12 weeks
-- As needed / no set schedule
-- N/A — not color-treated
+- As needed (no set schedule)
+- N/A (not color-treated)
 
 ## Current Concerns
 
@@ -58,8 +57,8 @@ When the questionnaire below changes, update that file to match.
 - Lack of shine/luster
 - Frizz
 - Scalp issues (itchy, flaky, oily)
+- Product buildup
 - None of the above
-- Product build up
 
 ## Heat & Styling Habits
 
@@ -73,11 +72,11 @@ When the questionnaire below changes, update that file to match.
 - Always
 - Sometimes
 - Never
-- N/A (don't use heat)
+- N/A (I don't use heat)
 
 ## Lifestyle & Environmental Exposure
 
-**How frequent are you active? (gym, classes, sports)**
+**How often do you sweat from exercise or activity?**
 - Daily
 - Several times a week
 - Occasionally
@@ -88,17 +87,18 @@ When the questionnaire below changes, update that file to match.
 - Moderate
 - Minimal
 
-**Are you frequently exposed to chlorine or saltwater (pool, ocean)?**
-- Yes, regularly
+**How often is your hair exposed to chlorine or saltwater (pool, ocean)?**
+- Regularly
 - Occasionally
-- Rarely/never
+- Rarely or never
 
 ## Mechanical Damage Factors
 
-**Before bed, how do you wear your hair?** *(select all that apply)*
-- Satin/silk pillowcase, bonnet, scrunchie
-- Hair band/ties/elastics
-- Hair left loose (no covering/ties)
+**How do you protect your hair at night?** *(select all that apply)*
+- Satin/silk pillowcase or bonnet
+- Cotton pillowcase (no protection)
+- Hair tied up tightly
+- Hair left loose
 
 **How often do you wear tight hairstyles (buns, ponytails, braids, twists, locs)?**
 - Daily
@@ -107,18 +107,19 @@ When the questionnaire below changes, update that file to match.
 - Rarely
 
 **How do you typically detangle your hair?**
-- Brush/comb, when dry
-- Brush/comb, when wet
+- Wide-tooth comb or fingers, on wet hair with conditioner
+- Brush, on dry hair
+- Brush, on damp hair
+- I rarely detangle carefully
 
 ## Goals
 
-**What's your main hair goal right now?** *(select all that apply)*
+**What's your main hair goal right now?**
 - Length retention/growth
 - Moisture/hydration
 - Damage repair
 - Definition (for curly/coily types)
 - Volume
-- Overall maintenance
 
 ---
 
